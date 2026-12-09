@@ -373,6 +373,16 @@ static constexpr BuiltInScriptRawData g_builtin_cmd[] =
 		,"erase all existing data and reflash target"
 	},
 	{
+		"hach_clean_boot_nosd",
+#include "hach_clean_boot_nosd.clst"
+		,"clean the existing bootloader from the target (no SD card)"
+	},
+	{
+		"hach_erase_and_flash_nosd",
+#include "hach_erase_and_flash_nosd.clst"
+		,"erase all existing data and reflash target (no SD card)"
+	},
+	{
 		nullptr,
 		nullptr,
 		nullptr,

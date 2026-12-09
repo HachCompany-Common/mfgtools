@@ -1,0 +1,31 @@
+uuu_version 1.4.149
+
+# Same as hach_erase_and_flash, for targets with no SD card (eMMC only)
+# @_flash.bin            | bootloader, which can extract from wic image
+# @_image   [_flash.bin] | wic image burn to emmc.
+
+# Get into u-boot, if the board isn't already booted
+SDPS: boot -scanterm -f _flash.bin -scanlimited 0x800000
+
+# Completely erase the eMMC
+FB: ucmd mmc dev 2
+FB: ucmd mmc erase 0 0x7fffffff
+
+# Erase the eMMC boot1 hwpart using its real size (see hach_erase_and_flash.lst)
+FB: ucmd mmc reg read extcsd 226 boot_size_mult
+FB: ucmd setexpr boot_blkcnt ${boot_size_mult} * 0x100
+FB: ucmd mmc dev 2 1
+FB: ucmd mmc erase 0 ${boot_blkcnt}
+
+# load eMMC using the same commands as emmc_burn_all.lst
+FB: ucmd setenv fastboot_dev mmc
+FB: ucmd setenv mmcdev ${emmc_dev}
+FB: ucmd mmc dev ${emmc_dev}
+FB: flash -raw2sparse all _image
+FB: flash -scanterm -scanlimited 0x800000 bootloader _flash.bin
+FB: ucmd if env exists emmc_ack; then ; else setenv emmc_ack 0; fi;
+FB: ucmd mmc partconf ${emmc_dev} ${emmc_ack} 1 0
+
+# reset the board, booting the new image
+FB: acmd reset
+FB: done

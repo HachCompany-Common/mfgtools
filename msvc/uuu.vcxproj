@@ -153,7 +153,13 @@ type $(SolutionDir)\..\uuu\hach_clean_boot.lst &gt;&gt; $(SolutionDir)\..\uuu\ha
 echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot.clst
 echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
 type $(SolutionDir)\..\uuu\hach_erase_and_flash.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
-echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst</Command>
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+type $(SolutionDir)\..\uuu\hach_clean_boot_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+type $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst</Command>
     </PreBuildEvent>
     <CustomBuildStep>
       <TreatOutputAsContent>true</TreatOutputAsContent>
@@ -215,7 +221,13 @@ type $(SolutionDir)\..\uuu\hach_clean_boot.lst &gt;&gt; $(SolutionDir)\..\uuu\ha
 echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot.clst
 echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
 type $(SolutionDir)\..\uuu\hach_erase_and_flash.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
-echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst</Command>
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+type $(SolutionDir)\..\uuu\hach_clean_boot_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+type $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst</Command>
     </PreBuildEvent>
     <CustomBuildStep>
       <TreatOutputAsContent>true</TreatOutputAsContent>
@@ -282,7 +294,13 @@ type $(SolutionDir)\..\uuu\hach_clean_boot.lst &gt;&gt; $(SolutionDir)\..\uuu\ha
 echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot.clst
 echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
 type $(SolutionDir)\..\uuu\hach_erase_and_flash.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
-echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst</Command>
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+type $(SolutionDir)\..\uuu\hach_clean_boot_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+type $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst</Command>
     </PreBuildEvent>
     <CustomBuildStep>
       <TreatOutputAsContent>true</TreatOutputAsContent>
@@ -349,7 +367,13 @@ type $(SolutionDir)\..\uuu\hach_clean_boot.lst &gt;&gt; $(SolutionDir)\..\uuu\ha
 echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot.clst
 echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
 type $(SolutionDir)\..\uuu\hach_erase_and_flash.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
-echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst</Command>
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+type $(SolutionDir)\..\uuu\hach_clean_boot_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_clean_boot_nosd.clst
+echo R^"####( &gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+type $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.lst &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst
+echo )####^" &gt;&gt; $(SolutionDir)\..\uuu\hach_erase_and_flash_nosd.clst</Command>
     </PreBuildEvent>
     <CustomBuildStep>
       <TreatOutputAsContent>true</TreatOutputAsContent>
